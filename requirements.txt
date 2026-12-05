@@ -1,0 +1,6 @@
+# Libraries needed for the project (install with: pip install -r requirements.txt)
+kafka-python>=2.0.3      # talk to Apache Kafka (producer + consumer)
+pandas>=2.0              # data transformation (DataFrames)
+pydantic>=2.0            # data validation
+psycopg2-binary>=2.9     # connect Python to PostgreSQL
+python-dotenv>=1.0       # read settings from the .env file

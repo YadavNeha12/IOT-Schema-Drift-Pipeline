@@ -1,0 +1,4 @@
+[
+  {"device_id": "SENSOR-003", "temp_c": 24.9, "hum": 51.0, "place": "delhi", "ts": "2026-12-03T10:03:00+00:00"},
+  {"deviceId": "SENSOR-005", "Temp": 30.5, "Hum": 66.0, "Place": "bengaluru", "TS": "2026-12-03T10:03:05+00:00"}
+]

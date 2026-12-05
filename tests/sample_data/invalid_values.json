@@ -1,0 +1,6 @@
+[
+  {"sensor_id": "SENSOR-001", "temperature": 150.0, "humidity": 120.0, "location": "Mumbai", "timestamp": "2026-12-03T10:05:00+00:00"},
+  {"sensor_id": "", "temperature": 25.0, "humidity": 50.0, "location": "Pune", "timestamp": "2026-12-03T10:05:05+00:00"},
+  {"sensor_id": "SENSOR-002", "temperature": "hot", "humidity": 50.0, "location": "Pune", "timestamp": "2026-12-03T10:05:10+00:00"},
+  {"sensor_id": "SENSOR-003", "temperature": 25.0, "humidity": 50.0, "location": "Delhi", "timestamp": "not-a-date"}
+]

@@ -1,0 +1,16 @@
+{
+  "versions": {
+    "v1": {
+      "fields": {
+        "sensor_id": "string",
+        "temperature": "number",
+        "humidity": "number",
+        "location": "string",
+        "timestamp": "string"
+      },
+      "first_seen": "2026-01-01T00:00:00+00:00",
+      "compatibility": "BASELINE",
+      "description": "Baseline schema (the original sensor format)"
+    }
+  }
+}
